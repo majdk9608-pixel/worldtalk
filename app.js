@@ -1,0 +1,10 @@
+const startBtn=document.getElementById('startBtn');
+const home=document.getElementById('home');
+const chat=document.getElementById('chat');
+const messages=document.getElementById('messages');
+const input=document.getElementById('messageInput');
+startBtn.addEventListener('click',()=>{home.classList.add('hidden');chat.classList.remove('hidden');chat.scrollIntoView({behavior:'smooth'});});
+document.getElementById('endBtn').addEventListener('click',()=>{chat.classList.add('hidden');home.classList.remove('hidden');});
+document.getElementById('skipBtn').addEventListener('click',()=>{messages.innerHTML='<div class="system-msg">تم إنشاء جلسة تجريبية جديدة. لا يوجد مستخدم حقيقي متصل.</div>';});
+document.getElementById('reportBtn').addEventListener('click',()=>alert('زر الإبلاغ تجريبي. يجب ربطه بنظام بلاغات ومراجعة قبل الإطلاق.'));
+document.getElementById('messageForm').addEventListener('submit',e=>{e.preventDefault();const value=input.value.trim();if(!value)return;const bubble=document.createElement('div');bubble.className='bubble mine';bubble.textContent=value;messages.appendChild(bubble);input.value='';messages.scrollTop=messages.scrollHeight;});

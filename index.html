@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101827">
+  <title>WorldTalk | تحدث حول العالم</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="shell">
+    <header class="topbar">
+      <a class="brand" href="#"><span class="globe">🌍</span> WorldTalk</a>
+      <span class="tag">نسخة تجريبية</span>
+    </header>
+
+    <section class="hero" id="home">
+      <div class="eyebrow">تواصل بلغتك، وافهم العالم</div>
+      <h1>العالم أقرب<br><span>مما تتخيل.</span></h1>
+      <p class="intro">تجربة دردشة عالمية بترجمة فورية وخصوصية مصممة بعناية.</p>
+
+      <div class="panel settings">
+        <label for="language">لغة واجهتك</label>
+        <select id="language">
+          <option value="ar">العربية</option>
+          <option value="en">English</option>
+          <option value="fr">Français</option>
+          <option value="es">Español</option>
+        </select>
+        <div class="privacy-note">🔒 لا نعرض اسمك أو رقم هاتفك أو موقعك الدقيق.</div>
+        <button id="startBtn" class="primary">ابدأ تجربة الدردشة <span>←</span></button>
+        <p class="small">هذه نسخة واجهة تجريبية فقط. لا يوجد اتصال بأشخاص حقيقيين أو ترجمة فعلية حتى الآن.</p>
+      </div>
+    </section>
+
+    <section class="chat panel hidden" id="chat">
+      <div class="chat-head">
+        <div><span class="online-dot"></span><strong>محادثة تجريبية</strong><p>🌐 دولة عشوائية · بدون أسماء</p></div>
+        <button class="quiet" id="endBtn">إنهاء</button>
+      </div>
+      <div class="messages" id="messages">
+        <div class="system-msg">بدأت جلسة تجريبية. الرسائل هنا محلية وليست مرسلة إلى شخص آخر.</div>
+        <div class="bubble theirs">مرحبًا! هذه رسالة توضيحية 👋</div>
+        <div class="bubble mine">أهلًا! كيف حالك؟</div>
+      </div>
+      <form id="messageForm" class="composer">
+        <input id="messageInput" maxlength="300" placeholder="اكتب رسالة تجريبية..." autocomplete="off">
+        <button class="primary send" type="submit">إرسال</button>
+      </form>
+      <div class="chat-actions">
+        <button class="quiet" id="skipBtn">تجربة محادثة أخرى</button>
+        <button class="danger" id="reportBtn">إبلاغ تجريبي</button>
+      </div>
+    </section>
+
+    <section class="safety">
+      <h2>الخصوصية والسلامة أولًا</h2>
+      <div class="safety-grid">
+        <article><b>🛡️</b><h3>حماية المستخدمين</h3><p>قبل إطلاق الدردشة الحقيقية، يجب إضافة إشراف وأدوات حظر وإبلاغ فعالة.</p></article>
+        <article><b>🌍</b><h3>الدولة فقط</h3><p>لا نعرض المدينة أو العنوان أو الإحداثيات أو عنوان IP للمستخدمين.</p></article>
+        <article><b>💬</b><h3>ترجمة مستقبلية</h3><p>واجهة الترجمة موجودة ضمن الخطة، وتحتاج ربط خدمة ترجمة آمنة بالخادم.</p></article>
+      </div>
+    </section>
+    <footer>WorldTalk © 2026 · نموذج أولي غير متصل بمستخدمين حقيقيين</footer>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
